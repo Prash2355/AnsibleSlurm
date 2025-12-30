@@ -1,0 +1,5 @@
+[slurm_controller]
+192.168.82.223 ansible_user=root ansible_password=redhat ansible_ssh_common_args='-o StrictHostKeyChecking=no'
+
+[slurm_compute]
+192.168.82.138 ansible_user=root ansible_password=redhat ansible_ssh_common_args='-o StrictHostKeyChecking=no'
